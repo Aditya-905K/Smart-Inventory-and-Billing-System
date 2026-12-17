@@ -4,6 +4,8 @@ I built this as a database project to see how a small shop could keep track of i
 
 The sample data is an electronics store (laptops, phones, keyboards, earbuds and so on), because that felt more realistic than "Product 1, Product 2".
 
+Website Live link : https://smart-inventory-and-billing-system-mqsdfghjk.streamlit.app/
+
 ## What it does
 
 - Add, edit, delete and view **customers**
@@ -132,6 +134,16 @@ SET total_amount = (
 ## The terminal version
 
 `main.py` was my first version, before I added the web app. It still runs with `python main.py`, but the web app is the one I actually use and keep up to date.
+
+<img width="1901" height="822" alt="image" src="https://github.com/user-attachments/assets/6b57bfef-267b-4aa4-b7b2-8897306b4d75" />
+
+<img width="1567" height="850" alt="image" src="https://github.com/user-attachments/assets/5c03fafa-48b7-4284-a0d4-633d8c7e5fac" />
+
+<img width="1508" height="870" alt="image" src="https://github.com/user-attachments/assets/ba9818d2-e575-4a51-9722-599f8b1b023a" />
+
+<img width="1511" height="852" alt="image" src="https://github.com/user-attachments/assets/5a5e8cbf-b496-4d4c-b0d7-01e593d1ff39" />
+
+<img width="1490" height="875" alt="image" src="https://github.com/user-attachments/assets/2ce93582-af16-4973-b4c1-838bda0db4ae" />
 
 ## Things I want to add
 
