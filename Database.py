@@ -20,10 +20,8 @@ def _database_url():
 def connection():
     url = _database_url()
     if url:
-        # Neon (or any Postgres given as one URL, ending with ?sslmode=require)
         con = psycopg2.connect(url)
     else:
-        # Old local setup (DB_HOST, DB_NAME, ...) still works
         con = psycopg2.connect(
             host=os.getenv("DB_HOST"),
             database=os.getenv("DB_NAME"),
